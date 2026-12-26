@@ -1,5 +1,7 @@
 # @tensorfeed/x402-base-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-rippermercs-tensorfeed-x402-base-mcp-061951fc/badge.svg)](https://www.tensorblock.co/mcp/servers/github-rippermercs-tensorfeed-x402-base-mcp-061951fc)
+
 Read-only MCP server for verifying x402 USDC settlements on Base mainnet. Drop it into any MCP-compatible agent (Claude Desktop, Claude Code, Cursor, ChatGPT) to independently audit x402 payment receipts on-chain, parse publisher `.well-known/x402` manifests, and check AFTA federation status. No private keys, no signing, no broadcasts.
 
 ```
